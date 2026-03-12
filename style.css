@@ -1,0 +1,138 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+ul {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background: white;
+  margin: 8px 0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+a {
+  display: block;           
+  padding: 12px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #0066cc;
+  font-weight: bold;
+}
+
+a:hover {
+  background: #f0f0f0;
+}
+
+/* ====================
+   CARTÕES DE COMÉRCIO
+==================== */
+.comercio {
+  background: white;
+  padding: 12px;
+  margin: 10px auto;
+  border-radius: 10px;
+  max-width: 500px;   /* largura fixa no PC */
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
+
+.nome {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #0066cc;
+}
+
+.endereco, .telefone {
+  margin-top: 5px;
+  color: #444;
+}
+
+/* ====================
+   BOTÃO VOLTAR
+==================== */
+.voltar {
+  position: absolute;   /* fixa no canto */
+  top: 15px;
+  left: 15px;
+  font-size: 24px;      /* tamanho da seta */
+  text-decoration: none;
+  color: #333;          /* cor da seta */
+  background: none;     /* remove fundo */
+  border: none;         /* remove borda */
+  padding: 0;           /* remove espaço */
+}
+
+
+.voltar:hover {
+  background-color: #f0f0f0;
+}
+
+/* ====================
+   RESPONSIVIDADE
+==================== */
+
+/* Tablets e celulares grandes */
+@media (max-width: 900px) {
+  ul {
+    max-width: 90%;
+  }
+
+  .comercio {
+    max-width: 90%;
+  }
+}
+
+/* Celulares médios/pequenos */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.4em;
+  }
+
+  .comercio {
+    max-width: 100%;  /* ocupa toda a tela */
+    padding: 10px;
+  }
+
+  .nome {
+    font-size: 1em;
+  }
+
+  .endereco, .telefone {
+    font-size: 0.9em;
+  }
+
+
+/* Celulares muito pequenos (tipo 320px) */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 1.2em;
+  }
+
+  .nome {
+    font-size: 0.95em;
+  }
+
+  .endereco, .telefone {
+    font-size: 0.8em;
+  }
+}
+}
